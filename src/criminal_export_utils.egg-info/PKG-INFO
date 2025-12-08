@@ -2,9 +2,9 @@ Metadata-Version: 2.4
 Name: criminal-export-utils
 Version: 0.1.0
 Summary: Utility library for exporting data to Excel and CSV files
-Author-email: Your Name <your.email@example.com>
-License: MIT
-Project-URL: Homepage, https://github.com/ValRudyka/criminal-export-utils
+Author-email: ValRudyka <val.rudika@gmail.com>
+License-Expression: MIT
+Project-URL: Homepage, https://github.com/ValRudyka/pypi-example
 Requires-Python: >=3.8
 Description-Content-Type: text/markdown
 License-File: LICENSE
